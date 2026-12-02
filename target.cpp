@@ -4,22 +4,19 @@
 using namespace std;
 
 int main() {
-    // Исправление кодировки консоли на UTF-8
+    
     SetConsoleOutputCP(65001);
     SetConsoleCP(65001);
 
-    // 1. Обычное целое число (4 байта)
     int health = 100;
 
-    // 2. Число с плавающей точкой (Float)
     float stamina = 100.0f;
 
-    // 3. Скрытое значение через XOR (защита от прямого поиска)
     int secretKey = 0x5A5A5A5A;
     int realCoins = 50;
     int encryptedCoins = realCoins ^ secretKey;
 
-    // 4. Динамическая память (указатель в куче)
+
     int* ammo = new int(30);
 
     int choice = 0;
